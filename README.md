@@ -2,8 +2,14 @@
 En este repositorio subire lo que es el trabajo final del RA2, que trato sobre un sistema de ventas que al momento de reliazarse una venta se genera un reporte este tambien cuenta con ingresar categorias,productos y clientes .
 
 Tecnologías Utilizadas: proyecto en C# con base de datos
+
+
 Lenguaje(s): C#
-Base de datos (si aplica): Sql Server 
+
+
+Base de datos : Sql Server 
+
+
 Entorno o IDE: Visual Estudio 
 
 
@@ -40,9 +46,17 @@ Y esta es la factura de la venta realizada:
 <img width="971" height="589" alt="image" src="https://github.com/user-attachments/assets/f6b33935-efef-41ab-be0c-518c095e056d" />
 
 Contexto Académico 
+
+
 Nivel: Secundaria Técnico Profesional
+
+
 Módulo Formativo: Desarrollo De Aplicaciones
+
+
  Curso / Sección: 5TOD2
+
+ 
  Año escolar: 2026
 
 
